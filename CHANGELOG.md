@@ -7,7 +7,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [unreleased]
 
 ### Changed
-- Converted CI/CD workflows into lightweight reusable caller workflows delegating to `treevg/github-workflows@v1`.
+- Converted CI/CD workflows into lightweight reusable caller workflows delegating to `treevg/github-workflows@v2` with automatic changelog-driven SemVer bump detection (removing the manual `bump` dropdown from `release.yml`).
 - Removed local `release_version.py` script as release automation is now centralized in `treevg/github-workflows`.
 
 ## [1.2.1] -- 2026-11-27
