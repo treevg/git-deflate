@@ -5,6 +5,8 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [unreleased]
+
+## [1.4.0] -- 2026-12-22
 ### Changed
 - Moved local composite hook actions from `.ci/actions/*` into `.github/actions/*` and upgraded caller workflows to `treevg/github-workflows@v3`.
 
