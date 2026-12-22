@@ -19,8 +19,7 @@ permissions:
 
 jobs:
   snapshot:
-    uses: treevg/github-workflows/.github/workflows/snapshot.yml@v2
+    uses: treevg/github-workflows/.github/workflows/snapshot.yml@v3
     with:
       run_tests: ${{ inputs.run_tests }}
       dry_run: ${{ inputs.dry_run }}
-    secrets: inherit
