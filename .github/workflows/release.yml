@@ -3,6 +3,11 @@ name: 🏷️ Release
 on:
   workflow_dispatch:
     inputs:
+      version:
+        description: 'Exact version (X.Y.Z), empty = infer from CHANGELOG.md'
+        required: false
+        default: ''
+        type: string
       dry_run:
         description: 'Dry run (preview release without committing, tagging, or pushing)'
         required: false
@@ -14,7 +19,7 @@ permissions:
 
 jobs:
   release:
-    uses: treevg/github-workflows/.github/workflows/release.yml@v2
+    uses: treevg/github-workflows/.github/workflows/release.yml@v3
     with:
+      version: ${{ inputs.version }}
       dry_run: ${{ inputs.dry_run }}
-    secrets: inherit
